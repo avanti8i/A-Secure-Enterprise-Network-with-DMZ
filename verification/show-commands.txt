@@ -1,0 +1,11 @@
+| Command                            | Device                                        |
+| ---------------------------------- | --------------------------------------------- |
+| show ip interface brief            | R1, ISP                                       |
+| show vlan brief                    | SW-CORE (and the access switches you like) |
+| show interfaces trunk              | SW-CORE                                       |
+| show ip route                      | R1, ISP                                       |
+| show ip dhcp binding               | R1                                            |
+| show ip nat translations           | R1                                            |
+| show access-lists                  | R1                                            |
+| show port-security interface fa0/x | SW-STAFF (use the port you secured)           |
+| show ip ssh                        | R1 and the switches                           |
