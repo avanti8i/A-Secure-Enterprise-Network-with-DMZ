@@ -22,7 +22,8 @@ A CCNA-level project: a segmented enterprise network with a DMZ, Internet access
 ## Devices
 2 × Cisco 2811 routers, 4 × Cisco 2960 switches, PCs, a laptop, and 2 servers.
 
-##screenshot of topology
+## Screenshot of the Topology 
+
 <img width="702" height="605" alt="Screenshot 2026-12-28 144305" src="https://github.com/user-attachments/assets/469d41a0-cafa-4c30-84ee-878603939f70" />
 
 ## Author
